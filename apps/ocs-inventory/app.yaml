@@ -14,7 +14,7 @@ kind: Deployment
 metadata:
   name: ocs-inventory-app
 spec:
-  replicas: 1
+  replicas: 0
   strategy:
     type: Recreate # PVC RWO
   selector:

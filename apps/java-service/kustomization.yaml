@@ -10,6 +10,14 @@ labels:
 
 patches:
   - target:
+      kind: Deployment
+      name: app
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 0
+
+  - target:
       kind: Ingress
     patch: |-
       - op: replace
